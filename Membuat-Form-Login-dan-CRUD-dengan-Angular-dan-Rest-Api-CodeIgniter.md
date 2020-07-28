@@ -4,6 +4,7 @@ Langkah-langkah Membuat Form Login dan CRUD dengan Angular dan Rest Api CodeIgni
 2. Kemudian akan muncul pertanyaan Which stylesheet format would you like to use? lalu pilih CSS.
 3. Maka akan ada folder baru bernama buku-tamu. Kemudian masuk kedalam folder dengan cmd, caranya cd buku-tamu selanjutnya masuk ke server dengan cara ng serve.
 4. Selanjutnya untuk memasang UI yaitu : component buku-tamu, detail-alamat, dialog-konfirmasi, login, dan tambah-alamat Caranya sebagai berikut: 
+
 ![1](https://user-images.githubusercontent.com/62325707/88685151-da9af080-d11f-11ea-8509-786262ec49b2.png)
 
 ![2](https://user-images.githubusercontent.com/62325707/88685153-db338700-d11f-11ea-9eeb-f20d37d1dff2.png)
